@@ -1,4 +1,11 @@
 /target
 .DS_Store
 .claude/settings.local.json
-*.png
+
+# Screenshots in the repo root. Art images under art/ and assets/ are tracked (via Git LFS).
+/*.png
+
+# Blender backup and temp files
+*.blend1
+*.blend2
+*.blend@

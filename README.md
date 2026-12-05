@@ -4,6 +4,8 @@ A three-lane MOBA prototype built with [Bevy](https://bevyengine.org) 0.16. It h
 League-style mechanics in an original space-western / energy-anime setting.
 See [GAME_DESIGN.md](GAME_DESIGN.md) for the full design, and
 [docs/characters/ROSTER.md](docs/characters/ROSTER.md) for the champion roster.
+Art direction and the 4-step art pipeline (references, concept, 3D model, avatar)
+are in [docs/art/README.md](docs/art/README.md).
 
 ## Run it
 
